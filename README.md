@@ -243,11 +243,18 @@ See the docstrings in `model.py` for details.
 If you find this work useful in your research, please consider citing:
 
 ```bibtex
-@article{DUALM_SMP_UREIT_VIFINET,
-  title   = {Cross-Modal Fusion 3D Electrical Impedance Tomography Framework for Spectral Complementarity Imaging Based on Optimal Information Supply and Physical Priors},
-  author  = {Zhao, Zhibo and Feng, Fu and Yang, Lin},
-  year    = {2026},
-  note    = {under review}
+@article{ZHAO2027105010,
+title = {Cross-modal fusion 3D electrical impedance tomography framework for spectral-complementarity reconstruction based on optimal information supply and physical priors},
+journal = {Information Fusion},
+volume = {140},
+pages = {105010},
+year = {2027},
+issn = {1566-2535},
+doi = {https://doi.org/10.1016/j.inffus.2026.105010},
+url = {https://www.sciencedirect.com/science/article/pii/S1566253526008869},
+author = {Zhibo Zhao and Xinsheng Cao and Xiao-Peng Li and Zhanqi Zhao and Meng Dai and Feng Fu and Lin Yang},
+keywords = {Three-dimensional electrical impedance tomography, Optimal measurement sensitivity, Adaptive compensation, Cross-modal fusion},
+abstract = {Three-dimensional (3D) Electrical Impedance Tomography (EIT) is a non-invasive, radiation-free imaging modality that reconstructs spatial conductivity distributions, with applications in lung ventilation monitoring and stroke detection. Deep learning has advanced 3D EIT reconstruction, yet existing approaches feed either raw boundary voltages or regularized reconstructions into the network, resulting in an information bottleneck. Raw boundary voltages preserve high-frequency information but cannot explicitly give spatial conductivity distribution. Regularized reconstructions provide structural priors while losing high-frequency details. The single information source constrains both structural fidelity and high-frequency detail recovery of 3D reconstructions. By exploiting the complementary advantages of these two modalities, this paper proposes a cross-modal fusion framework for spectral-complementarity reconstruction. The framework comprises three coupled modules, namely Dual-Maximum Stimulation–Measurement Pattern (Dual-M SMP), Uniform Reconstruction for EIT (UREIT), and Voltage–Image Fusion Imaging Network (VIFI-Net). Specifically, Dual-M SMP selects stimulation–measurement channels with maximal total Measurement Sensitivity (MS) under matroid-based independence constraints, ensuring optimal information supply. UREIT couples the compensation exponent with the regularization parameter to reduce the dispersion of the inverse-problem sensitivity, providing physical priors. Finally, VIFI-Net fuses the two complementary representations via reciprocity-based voltage-to-matrix mapping and asymmetric cross-modal attention. Experimental results show Dual-M SMP enhances average MS by 86.2% across six numerical models. UREIT improves reconstruction uniformity in 93% of the tested perturbations. VIFI-Net achieves the best structural fidelity and high-frequency detail recovery among the nine compared methods. Physical phantom experiments on the cylinder and head models confirm the applicability of the framework to real measurements.}
 }
 ```
 
